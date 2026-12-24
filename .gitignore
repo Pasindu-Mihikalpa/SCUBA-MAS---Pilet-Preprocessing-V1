@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+venv/
+.venv/
+# original photos stay on Google Drive
+/data/

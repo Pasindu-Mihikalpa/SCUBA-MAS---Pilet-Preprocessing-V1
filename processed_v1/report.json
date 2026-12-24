@@ -1,0 +1,48 @@
+{
+  "images_found": 334,
+  "status": {
+    "ok": 285,
+    "rejected": 41,
+    "review": 8
+  },
+  "split_images": {
+    "train": 204,
+    "val": 47,
+    "test": 42
+  },
+  "split_sites": {
+    "train": [
+      "kalkudah transect 3",
+      "kalkudah transect 9",
+      "kayankerni transect 10-11"
+    ],
+    "val": [
+      "kalkudah transect 4",
+      "kayankerni stills"
+    ],
+    "test": [
+      "kayankerni transect 12",
+      "kayankerni transect 9"
+    ]
+  },
+  "warnings": [],
+  "variants": [
+    "raw",
+    "lab",
+    "clahe",
+    "lab_clahe"
+  ],
+  "settings": {
+    "short_side": 512,
+    "lab_strength": 0.5,
+    "lab_max_shift": 15.0,
+    "clahe_clip": 2.0,
+    "clahe_grid": 8,
+    "min_side": 224,
+    "blur_below": 30.0,
+    "dark_below": 12.0,
+    "bright_above": 92.0,
+    "near_duplicate_bits": 4,
+    "seed": 42
+  }
+}
